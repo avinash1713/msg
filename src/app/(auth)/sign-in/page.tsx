@@ -46,7 +46,7 @@ function page() {
       });
     }
     if (result?.ok) {
-      router.replace("/dashboard");
+      window.location.href = "/dashboard";
     }
   };
 

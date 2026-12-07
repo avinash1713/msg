@@ -1,7 +1,7 @@
 import dbConnect from "@/lib/dbConnect";
 import UserModel from "@/models/user.model";
 import { usernameValidation } from "@/schemas/signUpSchema";
-import { success, z } from "zod";
+import { z } from "zod";
 
 const usernameQuerySchema = z.object({ username: usernameValidation });
 export async function GET(request: Request) {
